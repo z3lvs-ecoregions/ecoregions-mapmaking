@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+.pytest_cache/
+
+# Local work, caches, logs
+work/
+cache/
+*.log
+.DS_Store
+
+# Secrets and session leftovers (never commit)
+*.session
+*.sqlite
+*.sqlite3
+cookies.txt
+.cookies
+credentials*
+*secret*
+*passwd*
+*password*
+
+# Large GIS inputs (download separately; not part of this repo)
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qix
+*.sbn
+*.sbx
+*.shp.xml
+ne_10m_*/
+Ecoregions2017.*
