@@ -1,0 +1,10 @@
+# Python packages used by the map scripts. QGIS / PyQGIS and GDAL are
+# system installs, not pip packages. oxipng is a separate binary.
+numpy>=1.26
+pillow>=10.0
+shapely>=2.0
+pyproj>=3.6
+scipy>=1.11
+geopandas>=0.14
+pandas>=2.0
+pyvista>=0.43
