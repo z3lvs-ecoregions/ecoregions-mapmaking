@@ -12,8 +12,7 @@ planimetric Relief Map and a Zoom, often with an angled view.
 Antarctic ecoregions also have a South Pole (polar stereographic) pair.
 
 This repository holds the render scripts and a description of how the
-maps are made. The pipeline is run with help from [Grok Bot](https://grok.com/)
-agents. Large inputs (RESOLVE boundaries, Copernicus DEM tiles, Natural
+maps are made. Large inputs (RESOLVE boundaries, Copernicus DEM tiles, Natural
 Earth, SCAR, and REMA) are not included; they are passed in at render
 time.
 
